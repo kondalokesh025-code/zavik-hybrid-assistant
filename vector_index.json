@@ -1,0 +1,9 @@
+{
+  "fields": [
+    {"type": "vector", "path": "embedding", "numDimensions": 384, "similarity": "cosine"},
+    {"type": "filter", "path": "tenantId"},
+    {"type": "filter", "path": "sourceCollection"},
+    {"type": "filter", "path": "accessGroup"},
+    {"type": "filter", "path": "eventDate"}
+  ]
+}
